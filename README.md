@@ -1,4 +1,7 @@
-# Masters_thesis
+## 📖 Master's Thesis
+My full master's thesis, titled **"The associations between soil properties and aphid abundance in soybean agroecosystem"**, is officially published and available for download here:
+* [NTU Theses and Dissertations Repository (臺灣大學碩博士論文典藏系統)](http://hdl.handle.net/2462/NTU202600178)
+* **Permanent DOI**: [https://doi.org/10.6342/NTU202600178](https://doi.org/10.6342/NTU202600178)
 
 # 🌾 Statistical Pipelines and Visualizations for Soybean Aphid Thesis
 > **National Taiwan University | Department of Entomology**
